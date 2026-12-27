@@ -1,0 +1,585 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>香港兩天一夜行程</title>
+<meta name="claude:search" content="A one-page, phone-friendly itinerary for a relaxed two-day, one-night trip to Hong Kong, laid out as a timeline for each day. Each stop has its time, address, opening hours and a map link, and every MTR ride is spelled out with the coloured line, its direction, the number of stops and the stations passed. Notes an estimated budget and how to pay in cash at each stop, and photo spots for a compact camera at several stops. Compares three airport routes with times, costs and how to buy tickets, plus an MTR system map that can be enlarged and transport tips. Includes backup places, places left out and why, practical tips, and a box to tick off each stop. Bold red and yellow, like a Hong Kong minibus sign.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700;900&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#141011);--ink:light-dark(#1c1617,#f3eeee);--mute:light-dark(#5d5354,#b9adae);--red:light-dark(#c8202a,#e2454d);--redbg:light-dark(#c8202a,#5a1216);--yel:#ffcf1a;--card:light-dark(#f6f2f2,#211a1b);--line:light-dark(#e4dcdc,#3a2f30)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 "Noto Sans TC","PingFang TC","Microsoft JhengHei",sans-serif;overflow-x:clip}
+.band{padding-block:clamp(24px,4vw,56px);padding-left:max(5vw,16px);padding-right:max(5vw,16px)}
+.wrap{max-width:860px;margin:0 auto}
+h1,h2,h3{line-height:1.1;margin:0}
+a{color:inherit}
+.scroll{overflow-x:auto}html{scroll-padding-top:64px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+.top{background:var(--redbg);color:#fff}
+.sign{display:inline-block;background:var(--yel);color:#1c1617;font-weight:900;padding:4px 12px;border-radius:6px;font-size:15px}
+.top h1{font-size:clamp(36px,8vw,52px);font-weight:900;margin:14px 0 6px}
+.top p{margin:0;opacity:.92}
+.facts{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,230px),1fr));gap:10px;margin-top:22px}
+.fact{background:rgba(255,255,255,.12);border-radius:12px;padding:12px 14px}
+.fact b{display:block;font-size:17px}
+.fact span{font-size:14px;opacity:.9}
+.legend{display:flex;flex-wrap:wrap;gap:8px;margin-top:16px}
+.legend span{display:inline-flex;align-items:center;gap:6px;font-size:14px;background:rgba(255,255,255,.12);border-radius:99px;padding:4px 10px}
+.legend i{width:12px;height:12px;border-radius:50%;display:inline-block;border:2px solid #fff}
+</style>
+<header class="top band"><div class="wrap">
+<span class="sign">2026/12/28 一 → 12/29 二</span>
+<h1>香港兩天一夜</h1>
+<p>輕鬆版：每天只排幾個點，中間留休息時間。媽媽看劉德華，我在尖沙咀吃一輪。</p>
+<div class="facts">
+<div class="fact"><span>去程　長榮</span><b>08:10 桃園 → 10:10 香港</b></div>
+<div class="fact"><span>回程　長榮</span><b>15:30 香港 → 17:10 桃園</b></div>
+<div class="fact"><span>住宿</span><b>香港百樂酒店</b><span>尖沙咀漆咸道南 61–65 號｜尖沙咀站 B2 或尖東站 P3 出口，步行約 5 分鐘</span></div>
+<div class="fact"><span>演唱會　紅館</span><b>20:15 開場，約 23:00 散場</b></div>
+</div>
+<div class="legend">
+<span><i style="background:#00888a"></i>機場快綫</span><span><i style="background:#f7943e"></i>東涌綫</span><span><i style="background:#e2231a"></i>荃灣綫</span><span><i style="background:#0075c2"></i>港島綫</span><span><i style="background:#9a3820"></i>屯馬綫</span>
+</div>
+</div></header>
+
+<style>
+nav{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line)}
+nav .row{display:flex;gap:6px;max-width:860px;margin:0 auto;padding:8px max(5vw,16px)}
+nav a{flex:none;text-decoration:none;font-weight:700;font-size:15px;padding:10px 14px;border-radius:999px;background:var(--card)}
+nav a:focus-visible{outline:3px solid var(--red)}
+</style>
+<nav><div class="row scroll">
+<a href="#ticket">買票方式</a><a href="#airport">機場路線</a><a href="#map">路線圖</a><a href="#know">交通小知識</a><a href="#day1">12/28</a><a href="#day2">12/29</a><a href="#sweet">甜品飲料</a><a href="#backup">備選</a><a href="#skip">沒排入</a><a href="#tips">提醒</a><a href="#money">記帳</a>
+</div></nav>
+
+<style>
+.tk{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,250px),1fr));gap:12px}
+.tk div{background:var(--card);border-radius:14px;padding:14px 16px}
+.tk b{display:block;font-size:17px;margin-bottom:4px}
+.tk p{margin:0;font-size:15px}
+.sec h2{font-size:clamp(26px,5vw,36px);font-weight:900;margin-bottom:6px}
+.sec .sub{color:var(--mute);margin:0 0 16px}
+</style>
+<section class="sec band" id="ticket"><div class="wrap">
+<h2>地鐵怎麼買票</h2>
+<p class="sub">帶現金，在售票機或客務中心買單程票。</p>
+<div class="tk">
+<div><b>機場快線：人工櫃台買兩人團體票</b><p>機場快線只坐「機場 ↔ 青衣」這一段。兩人一起到機場快線的<b>客務中心</b>（有站務員的櫃台），說「兩位，團體票，到青衣」（回程說「到機場」）。可以付現金，也找得開 HK$500，在這裡換開大鈔。</p></div>
+<div><b>一般地鐵：售票機投現金</b><p>在青衣出閘後，到一般地鐵的售票機買單程票到「尖沙咀」。市區其他地鐵也一樣在售票機買，一人一張，買到終點站，轉線不用出閘。售票機收硬幣和小鈔，通常不收 HK$500。</p></div>
+<div><b>不會按就找站務員</b><p>售票機旁有人工櫃台，可以請站務員教你按、或幫你換零錢。車票出站時會被收回，途中要收好。月台上方會寫列車往哪裡，下面每段路線都寫了搭「往哪裡」的車、坐幾站。</p></div>
+</div>
+</div></section>
+
+<style>
+.ar{display:grid;gap:16px}
+.rc{background:var(--card);border-radius:16px;padding:16px}
+.rc h3{font-size:20px;font-weight:900}
+.rc .why2{color:var(--mute);font-size:15px;margin:4px 0 10px}
+.kv{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,160px),1fr));gap:8px;margin:10px 0}
+.kv div{background:var(--bg);border-radius:10px;padding:8px 12px;font-size:14px}
+.kv b{display:block;font-size:17px;color:var(--red)}
+.rc h4{margin:14px 0 4px;font-size:16px}
+.rc .tkt{font-size:15px;margin:6px 0 0}
+.gt{width:100%;border-collapse:collapse;font-size:15px;margin-top:8px}
+.gt th,.gt td{text-align:left;padding:8px;border-bottom:1px solid var(--line)}
+.kn{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,250px),1fr));gap:12px}
+.kn div{background:var(--card);border-radius:14px;padding:14px 16px}
+.kn b{font-size:17px}.kn p{margin:4px 0 0;font-size:15px}
+</style>
+<section class="sec band" id="airport" style="background:var(--card)"><div class="wrap">
+<h2>機場 ↔ 飯店：三條路線怎麼選</h2>
+<p class="sub">行程表裡用的是第 1 條（青衣，最省錢）。三條都要在機場快線下車後出閘、另外買一般地鐵票。時間已含買票和走路。</p>
+<div class="ar" id="ar"></div>
+<div class="rc" style="margin-top:16px"><h3>機場快線兩人團體票價格</h3><p class="why2">要兩人一起到機場快線客務中心（人工櫃台）買，價格以櫃台為準。一般單程票一人：青衣 HK$80、九龍 HK$115、香港 HK$130。</p>
+<div class="scroll"><table class="gt"><thead><tr><th>機場 ↔</th><th>兩人團體票</th><th>平均每人</th><th>機場快線車程</th></tr></thead><tbody>
+<tr><td>青衣</td><td>HK$100</td><td>HK$50</td><td>約 14 分鐘</td></tr>
+<tr><td>九龍</td><td>HK$150</td><td>HK$75</td><td>約 22 分鐘</td></tr>
+<tr><td>香港（中環）</td><td>HK$170</td><td>HK$85</td><td>約 24 分鐘</td></tr>
+</tbody></table></div></div>
+</div></section>
+
+<style>
+.mp{display:block;width:100%;padding:0;border:0;background:none;cursor:zoom-in;border-radius:14px;overflow:hidden}
+.mp img{display:block;width:100%;height:auto}
+.mp:focus-visible{outline:3px solid var(--red)}
+.lnk{display:flex;flex-wrap:wrap;gap:10px;margin-top:12px}
+.lnk a{font-weight:700;color:var(--red);padding:10px 0}
+#ov{position:fixed;inset:0;z-index:20;background:rgba(0,0,0,.92);display:none;flex-direction:column}
+#ov.on{display:flex}
+#ov .bar2{display:flex;justify-content:space-between;align-items:center;padding:8px 12px;color:#fff}
+#ov button{min-height:44px;min-width:44px;border-radius:10px;border:0;background:#fff;color:#1c1617;font:700 16px inherit;padding:0 14px;cursor:pointer}
+#ov .pan{flex:1;overflow:auto;-webkit-overflow-scrolling:touch}
+#ov .pan img{display:block;width:2000px;max-width:none;height:auto}
+</style>
+<section class="sec band" id="map" style="background:var(--card)"><div class="wrap">
+<h2>港鐵路線圖</h2>
+<p class="sub">點圖片可以放大，用手指拖拉查看。路線圖上兩站之間的虛線，代表要出閘走路轉乘。</p>
+<button class="mp" id="mpb" type="button" aria-label="放大港鐵路線圖"><img src="mtr-map.jpg" alt="港鐵路線圖" loading="lazy"></button>
+<div class="lnk"><a href="https://www.mtr.com.hk/archive/ch/services/routemap.pdf" target="_blank" rel="noopener">港鐵官方路線圖（PDF）›</a><a href="https://www.mtr.com.hk/" target="_blank" rel="noopener">港鐵官網 ›</a></div>
+</div></section>
+<div id="ov" role="dialog" aria-label="港鐵路線圖"><div class="bar2"><span>拖拉查看，兩指可縮放</span><button type="button" id="ovc">關閉</button></div><div class="pan"><img src="mtr-map.jpg" alt="港鐵路線圖（放大）"></div></div>
+
+<section class="sec band" id="know"><div class="wrap">
+<h2>交通小知識</h2>
+<p class="sub">出發前看一次，到時候比較不會慌。</p>
+<div class="kn" id="kn"></div>
+</div></section>
+
+<style>
+.day h2{font-size:clamp(30px,6vw,42px);font-weight:900}
+.day .sub{color:var(--mute);margin:6px 0 18px}
+.prog{height:8px;background:var(--card);border-radius:99px;overflow:hidden;margin-bottom:22px}
+.prog i{display:block;height:100%;width:0;background:var(--red);transition:width .3s}
+ol.tl{list-style:none;margin:0;padding:0}
+.st{display:grid;grid-template-columns:64px minmax(0,1fr);gap:12px;position:relative;padding-bottom:16px}
+.st::before{content:"";position:absolute;left:31px;top:34px;bottom:0;width:2px;background:var(--line)}
+.st:last-child::before{display:none}
+.tm{font-weight:900;font-size:17px;color:var(--red);padding-top:12px;text-align:center}
+.cd{background:var(--card);border-radius:14px;padding:14px 16px}
+.st.solo .cd{border:2px solid var(--yel)}
+.st.rest .cd{background:transparent;border:1px dashed var(--line)}
+.hd{display:flex;gap:10px;align-items:flex-start}
+.hd h3{font-size:19px;font-weight:700;flex:1;padding-top:2px}
+.ck{flex:none;width:44px;height:44px;margin:-8px -8px 0 0;display:grid;place-items:center;cursor:pointer}
+.ck input{width:24px;height:24px;accent-color:var(--red);cursor:pointer}
+.st.done .cd{opacity:.5}
+.tags{display:flex;flex-wrap:wrap;gap:6px;margin:6px 0 4px}
+.tg{font-size:13px;font-weight:700;padding:2px 9px;border-radius:99px;background:var(--bg);border:1px solid var(--line)}
+.tg.gift{background:var(--yel);color:#1c1617;border-color:var(--yel)}
+.tg.easy{background:var(--red);color:#fff;border-color:var(--red)}
+.cd p{margin:6px 0 0;font-size:15px}
+.cd .k{color:var(--mute)}
+.cd a.map{display:inline-block;margin-top:8px;font-size:14px;font-weight:700;color:var(--red);padding:6px 0}
+.cash{margin-top:10px!important;padding:8px 12px;border-radius:10px;background:var(--bg);border-left:4px solid var(--yel);font-size:14px!important}
+.cash b{color:var(--red)}
+.split{margin:6px 0 18px;padding:12px 16px;border-radius:12px;background:var(--yel);color:#1c1617;font-weight:700}
+.rt{margin-top:10px;display:grid;gap:8px}
+.leg{display:grid;grid-template-columns:8px minmax(0,1fr);gap:10px;background:var(--bg);border-radius:10px;padding:10px 12px}
+.leg .bar{border-radius:4px}
+.leg b{font-size:16px}
+.leg .ln{display:inline-block;color:#fff;font-size:13px;font-weight:700;padding:1px 8px;border-radius:99px;margin-right:6px}
+.leg small{display:block;color:var(--mute);font-size:13px;margin-top:2px}
+.xf{font-size:14px;padding:2px 0 2px 20px;color:var(--mute)}
+.xf b{color:var(--ink)}
+</style>
+
+<section class="day band" id="day1"><div class="wrap">
+<h2>12/28（一）抵港・上環買伴手禮・演唱會</h2>
+<p class="sub">中午和媽媽的朋友三人吃午餐，下午逛上環、中環幾家店，17:15 左右回飯店入住休息，晚餐後送媽媽進紅館。交通時間都有多預留。</p>
+<div class="prog"><i id="p1"></i></div>
+<ol class="tl" id="d1"></ol>
+</div></section>
+
+<section class="day band" id="day2" style="background:var(--card)"><div class="wrap">
+<h2>12/29（二）飯店早餐・小巴紀念品・回家</h2>
+<p class="sub">飯店吃早餐、回房休息，09:40 出門，全部集中在佐敦一站附近。11:40 回房間收行李，12:00 前退房，12:10 出發去機場。</p>
+<div class="prog" style="background:var(--bg)"><i id="p2"></i></div>
+<ol class="tl" id="d2"></ol>
+</div></section>
+
+<style>
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,250px),1fr));gap:12px}
+.box{background:var(--card);border-radius:14px;padding:14px 16px}
+.box b{font-size:17px}
+.box p{margin:4px 0 0;font-size:15px}
+.box a{display:inline-block;margin-top:6px;font-size:14px;font-weight:700;color:var(--red);padding:6px 0}
+.why{display:grid;grid-template-columns:minmax(0,9em) minmax(0,1fr);gap:4px 14px;border-top:1px solid var(--line);padding:10px 0;font-size:15px}
+.why b{font-size:16px}
+@media(max-width:520px){.why{grid-template-columns:1fr}}
+</style>
+
+<section class="sec band" id="sweet"><div class="wrap">
+<h2>楊枝甘露和手搖飲：順路就能買</h2>
+<p class="sub">都在行程經過的地方，不用另外繞路。</p>
+<div class="grid" id="sw"></div>
+</div></section>
+
+<section class="sec band" id="backup" style="background:var(--card)"><div class="wrap">
+<h2>備選：臨時換店就用這些</h2>
+<p class="sub">都在你的清單裡，和行程裡的店同類型。排隊太久或想換口味時直接換。</p>
+<div class="grid" id="bk"></div>
+</div></section>
+
+<section class="sec band" id="skip"><div class="wrap">
+<h2>沒排進行程的地方和原因</h2>
+<p class="sub">篩選條件：排隊不超過 15 分鐘、地鐵可達、不重複，而且媽媽走起來不吃力。</p>
+<div id="sk"></div>
+</div></section>
+
+<section class="sec band" id="tips" style="background:var(--card)"><div class="wrap">
+<h2>出發前提醒</h2>
+<div class="grid" id="tp"></div>
+<p class="sub" style="margin-top:18px;font-size:14px">營業時間是 2026 年 12 月從 Google 地圖查到的，出發前一天建議再確認一次。打勾的進度只存在這支手機上。</p>
+</div></section>
+
+<style>
+.m-sum{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,180px),1fr));gap:10px;margin-bottom:14px}
+.m-sum div{background:var(--card);border-radius:14px;padding:12px 14px}
+.m-sum span{display:block;font-size:14px;color:var(--mute)}
+.m-sum b{display:block;font-size:22px;font-weight:900}
+.m-sum small{display:block;font-size:13px;color:var(--mute)}
+.m-sum .m-left{background:var(--redbg);color:#fff}
+.m-sum .m-left span,.m-sum .m-left small{color:#fff;opacity:.9}
+.m-sum .m-left b{font-size:30px}
+.m-sum .m-left.neg{background:#7a1d00}
+.m-start{display:flex;flex-direction:column;gap:6px;margin-top:4px}
+.m-start label{display:grid;grid-template-columns:3em 1fr;align-items:center;gap:6px;font-size:14px;font-weight:700}
+.m-sum .m-left .m-warn{display:none;margin-top:4px;font-size:13px;font-weight:700;background:var(--yel);color:#1c1617;opacity:1;border-radius:6px;padding:2px 8px;width:fit-content}
+.m-sum .m-left.low .m-warn{display:block}
+.m-list .tr .am{color:#0075c2}
+.m-list .tr{border-style:dashed}
+.m-card{background:var(--card);border-radius:14px;padding:14px 16px;margin-bottom:14px}
+.m-card h3{font-size:18px;font-weight:900;margin-bottom:10px}
+.m-f{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,140px),1fr));gap:10px}
+.m-f label{display:flex;flex-direction:column;gap:4px;font-size:14px;font-weight:700}
+.m-f .wide{grid-column:1/-1}
+#money input,#money select{font:16px inherit;font-family:inherit;color:var(--ink);background:var(--bg);border:1px solid var(--line);border-radius:10px;padding:10px 12px;min-height:44px;width:100%}
+#money input:focus-visible,#money select:focus-visible,#money button:focus-visible{outline:3px solid var(--red);outline-offset:1px}
+.m-seg{display:flex;gap:6px;flex-wrap:wrap}
+.m-seg button{flex:1 1 0;min-width:70px}
+#money button{min-height:44px;border-radius:10px;border:1px solid var(--line);background:var(--bg);color:var(--ink);font:700 15px inherit;font-family:inherit;padding:0 14px;cursor:pointer}
+#money button.on{background:var(--red);border-color:var(--red);color:#fff}
+#money button.pri{background:var(--red);border-color:var(--red);color:#fff;width:100%;font-size:17px}
+.m-btns{display:flex;gap:8px;margin-top:12px}
+.m-btns button{flex:1}
+.m-day{font-weight:900;font-size:16px;margin:14px 0 6px}
+.m-list{list-style:none;margin:0;padding:0;display:grid;gap:8px}
+.m-list li{background:var(--bg);border:1px solid var(--line);border-radius:12px;padding:10px 12px;display:grid;grid-template-columns:1fr auto;gap:2px 10px;align-items:center}
+.m-list .nm{font-weight:700;overflow-wrap:anywhere}
+.m-list .mt{font-size:13px;color:var(--mute);grid-column:1}
+.m-list .am{font-weight:900;font-size:17px;text-align:right;grid-row:1;grid-column:2}
+.m-list .tw{font-size:13px;color:var(--mute);text-align:right;grid-column:2;grid-row:2}
+.m-list .in .am{color:#1a7f37}
+.m-list .ac{grid-column:1/-1;display:flex;gap:8px;margin-top:6px}
+.m-list .ac button{min-height:38px;font-size:14px}
+.m-empty{color:var(--mute);font-size:15px;margin:6px 0 0}
+.m-brk{display:flex;flex-wrap:wrap;gap:6px;margin-top:6px}
+.m-brk span{background:var(--bg);border:1px solid var(--line);border-radius:99px;padding:4px 10px;font-size:14px}
+.m-cv{display:grid;grid-template-columns:1fr auto 1fr;gap:8px;align-items:end}
+.m-cv .eq{font-weight:900;font-size:20px;padding-bottom:10px}
+.m-rate{font-size:14px;color:var(--mute);margin:10px 0 0}
+.m-rate b{color:var(--ink)}
+#m-copybox{display:none;margin-top:10px;width:100%;min-height:140px;font:14px/1.5 inherit;font-family:inherit;color:var(--ink);background:var(--bg);border:1px solid var(--line);border-radius:10px;padding:10px}
+</style>
+<section class="sec band" id="money"><div class="wrap">
+<h2>港幣記帳</h2>
+<p class="sub">記錄只存在這支手機的瀏覽器裡，建議用一支手機幫兩人一起記。現金剩餘只扣用現金付的項目，刷卡另外統計；「分錢」只是在兩人之間移動，不算花費。</p>
+
+<div class="m-sum">
+<div><span>起始現金（港幣）</span><div class="m-start"><label>我<input id="m-start-me" type="number" inputmode="decimal" min="0" step="any" aria-label="我的起始現金"></label><label>媽媽<input id="m-start-mom" type="number" inputmode="decimal" min="0" step="any" aria-label="媽媽的起始現金"></label></div><small id="m-start-tot"></small></div>
+<div class="m-left" id="m-leftbox-me"><span>我的現金剩餘</span><b id="m-left-me">HK$0</b><small id="m-left-me-tw"></small><span class="m-warn">剩不多了，可以分錢</span></div>
+<div class="m-left" id="m-leftbox-mom"><span>媽媽的現金剩餘</span><b id="m-left-mom">HK$0</b><small id="m-left-mom-tw"></small><span class="m-warn">剩不多了，可以分錢</span></div>
+<div><span>兩人合計剩餘</span><b id="m-left">HK$0</b><small id="m-left-tw"></small></div>
+<div><span>現金已花</span><b id="m-cash">HK$0</b><small id="m-cash-tw"></small></div>
+<div><span>刷卡已花</span><b id="m-card">HK$0</b><small id="m-card-tw"></small></div>
+</div>
+
+<div class="m-card">
+<h3 id="m-ftitle">新增一筆</h3>
+<div class="m-f">
+<label class="wide">日期<div class="m-seg" id="m-date" role="group" aria-label="日期"><button type="button" data-v="12/27">出發前</button><button type="button" data-v="12/28">12/28</button><button type="button" data-v="12/29">12/29</button></div></label>
+<label class="wide">項目<input id="m-name" type="text" placeholder="例如：燒鵝午餐、機場快綫" maxlength="60"></label>
+<label>金額（港幣）<input id="m-amt" type="number" inputmode="decimal" min="0" step="any" placeholder="0"></label>
+<label id="m-lab-cat">分類<select id="m-cat"><option>交通</option><option>餐飲</option><option>甜品飲料</option><option>購物伴手禮</option><option>門票</option><option>押金</option><option>其他</option></select></label>
+<label class="wide" id="m-lab-pay">付款方式<div class="m-seg" id="m-pay" role="group" aria-label="付款方式"><button type="button" data-v="現金">現金</button><button type="button" data-v="刷卡">刷卡</button></div></label>
+<label class="wide"><span id="m-who-t">誰付的</span><div class="m-seg" id="m-who" role="group" aria-label="誰付的"><button type="button" data-v="我">我</button><button type="button" data-v="媽媽">媽媽</button></div></label>
+<label class="wide">類型<div class="m-seg" id="m-type" role="group" aria-label="類型"><button type="button" data-v="out">支出</button><button type="button" data-v="in">退回（例如押金）</button><button type="button" data-v="tr">分錢給對方</button></div></label>
+</div>
+<p id="m-err" class="m-empty" style="color:var(--red);display:none"></p>
+<div class="m-btns"><button type="button" class="pri" id="m-add">新增</button></div>
+<div class="m-btns" id="m-editbtns" style="display:none"><button type="button" id="m-cancel">取消修改</button></div>
+</div>
+
+<div class="m-card">
+<h3>花費明細</h3>
+<div id="m-brk"></div>
+<div id="m-items"></div>
+<div class="m-btns"><button type="button" id="m-copy">複製全部記錄</button><button type="button" id="m-clear">清除全部</button></div>
+<p id="m-copied" class="m-empty" style="display:none"></p>
+<textarea id="m-copybox" readonly aria-label="全部記錄"></textarea>
+</div>
+
+<div class="m-card">
+<h3>港幣 ⇄ 新台幣</h3>
+<div class="m-cv">
+<label class="m-f" style="display:flex;flex-direction:column;gap:4px;font-size:14px;font-weight:700">港幣 HK$<input id="m-hkd" type="number" inputmode="decimal" min="0" step="any" placeholder="0"></label>
+<span class="eq">⇄</span>
+<label class="m-f" style="display:flex;flex-direction:column;gap:4px;font-size:14px;font-weight:700">新台幣 NT$<input id="m-twd" type="number" inputmode="decimal" min="0" step="any" placeholder="0"></label>
+</div>
+<p class="m-rate" id="m-rateinfo">匯率讀取中…</p>
+<div class="m-f" style="margin-top:10px">
+<label>手動輸入匯率（1 港幣 = ? 新台幣）<input id="m-rate" type="number" inputmode="decimal" min="0" step="any"></label>
+<label>&nbsp;<button type="button" id="m-refresh">重新抓取最新匯率</button></label>
+</div>
+<p class="m-rate">這是市場參考匯率，跟銀行或換匯店的實際匯率會有一點差距。</p>
+</div>
+</div></section>
+
+<script>
+{
+const LK='hk-trip-ledger',RK='hk-trip-rate',$=id=>document.getElementById(id);
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const load=(k,d)=>{try{const v=JSON.parse(localStorage.getItem(k));return v==null?d:v}catch(e){return d}};
+const save=(k,v)=>{try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}};
+let L=load(LK,null);if(!L||!Array.isArray(L.items))L={items:[]};
+if(!(L.startMe>=0))L.startMe=2080;if(!(L.startMom>=0))L.startMom=2600;delete L.start;
+let R=load(RK,null);if(!R||!(R.rate>0))R={rate:4.21,time:'',src:'預設'};
+const fmt=n=>Math.abs(Math.round(n*10)/10).toLocaleString('zh-TW',{maximumFractionDigits:1});
+const neg=n=>Math.round(n*10)/10<0?'-':'';
+const hk=n=>neg(n)+'HK$'+fmt(n),tw=n=>'約 '+(Math.round(n*R.rate)<0?'-':'')+'NT$'+Math.abs(Math.round(n*R.rate)).toLocaleString('zh-TW');
+const other=w=>w==='我'?'媽媽':'我';
+const sel={date:'12/28',pay:'現金',who:'我',type:'out'};
+const now=new Date(),md=(now.getMonth()+1)+'/'+now.getDate();
+if(md==='12/29')sel.date='12/29';else if(now.getFullYear()===2026&&now.getMonth()===11&&now.getDate()<28)sel.date='12/27';
+let editing=null;
+const segs={date:'m-date',pay:'m-pay',who:'m-who',type:'m-type'};
+const paint=()=>{for(const k in segs)$(segs[k]).querySelectorAll('button').forEach(b=>{const on=b.dataset.v===sel[k];b.classList.toggle('on',on);b.setAttribute('aria-pressed',on)});
+ const tr=sel.type==='tr';$('m-lab-cat').style.display=tr?'none':'';$('m-lab-pay').style.display=tr?'none':'';
+ $('m-who-t').textContent=tr?'誰分出去（分給另一個人）':'誰付的';$('m-name').placeholder=tr?'可不填，會自動寫「'+sel.who+'分給'+other(sel.who)+'」':'例如：燒鵝午餐、機場快綫'};
+for(const k in segs)$(segs[k]).addEventListener('click',e=>{const b=e.target.closest('button');if(b){sel[k]=b.dataset.v;paint()}});
+const sign=it=>it.type==='in'?-1:1;
+const wallets=()=>{const w={'我':+L.startMe||0,'媽媽':+L.startMom||0};let cash=0,card=0;const byCat={},byWho={};
+ L.items.forEach(it=>{if(it.type==='tr'){w[it.who]-=it.amt;w[other(it.who)]+=it.amt;return}
+  const v=it.amt*sign(it);if(it.pay==='現金'){cash+=v;w[it.who]-=v}else card+=v;byCat[it.cat]=(byCat[it.cat]||0)+v;byWho[it.who]=(byWho[it.who]||0)+v});
+ return {w,cash,card,byCat,byWho}};
+const render=()=>{
+ $('m-start-me').value=L.startMe;$('m-start-mom').value=L.startMom;
+ const {w,cash,card,byCat,byWho}=wallets(),tot=w['我']+w['媽媽'];
+ $('m-start-tot').textContent='合計 '+hk((+L.startMe||0)+(+L.startMom||0));
+ [['me','我'],['mom','媽媽']].forEach(([k,n])=>{$('m-left-'+k).textContent=hk(w[n]);$('m-left-'+k+'-tw').textContent=tw(w[n]);$('m-leftbox-'+k).classList.toggle('neg',w[n]<0);$('m-leftbox-'+k).classList.toggle('low',w[n]<100)});
+ $('m-left').textContent=hk(tot);$('m-left-tw').textContent=tw(tot);
+ $('m-cash').textContent=hk(cash);$('m-cash-tw').textContent=tw(cash);
+ $('m-card').textContent=hk(card);$('m-card-tw').textContent=tw(card);
+ const cats=Object.entries(byCat),whos=Object.entries(byWho);
+ $('m-brk').innerHTML=cats.length?`<div class="m-brk">${cats.map(([k,v])=>`<span>${esc(k)} ${hk(v)}</span>`).join('')}</div><div class="m-brk">${whos.map(([k,v])=>`<span>${esc(k)}付 ${hk(v)}</span>`).join('')}</div>`:'';
+ if(!L.items.length){$('m-items').innerHTML='<p class="m-empty">還沒有記錄，從上面新增第一筆。</p>';return}
+ const days=['12/27','12/28','12/29'],names={'12/27':'出發前','12/28':'12/28（一）','12/29':'12/29（二）'};
+ $('m-items').innerHTML=days.filter(d=>L.items.some(i=>i.date===d)).map(d=>{
+  const its=L.items.filter(i=>i.date===d),tot=its.reduce((s,i)=>i.type==='tr'?s:s+i.amt*sign(i),0);
+  return `<div class="m-day">${names[d]}　共 ${hk(tot)}</div><ul class="m-list">${its.map(i=>{const tr=i.type==='tr';
+   const meta=tr?`分錢・${esc(i.who)} → ${esc(other(i.who))}・不算花費`:`${esc(i.cat)}・${esc(i.pay)}・${esc(i.who)}付${i.type==='in'?'・退回':''}`;
+   return `<li class="${i.type==='in'?'in':tr?'tr':''}"><span class="nm">${esc(i.name)}</span><span class="am">${i.type==='in'?'+':tr?'⇄ ':''}${hk(i.amt)}</span><span class="mt">${meta}</span><span class="tw">${tw(i.amt)}</span><span class="ac"><button type="button" data-ed="${i.id}">修改</button><button type="button" data-del="${i.id}">刪除</button></span></li>`}).join('')}</ul>`}).join('');
+};
+const resetForm=()=>{editing=null;$('m-name').value='';$('m-amt').value='';$('m-cat').selectedIndex=0;sel.type='out';paint();$('m-ftitle').textContent='新增一筆';$('m-add').textContent='新增';$('m-editbtns').style.display='none';$('m-err').style.display='none'};
+$('m-add').addEventListener('click',()=>{
+ const tr=sel.type==='tr';let name=$('m-name').value.trim();const amt=parseFloat($('m-amt').value);
+ if(tr&&!name)name=sel.who+'分給'+other(sel.who);
+ if(!name||!(amt>0)){$('m-err').textContent=!name?'請填項目名稱。':'請填大於 0 的金額。';$('m-err').style.display='block';return}
+ const it={id:editing||Date.now().toString(36)+Math.random().toString(36).slice(2,6),date:sel.date,name,amt,cat:tr?'分錢':$('m-cat').value,pay:tr?'現金':sel.pay,who:sel.who,type:sel.type};
+ if(editing){const i=L.items.findIndex(x=>x.id===editing);if(i>-1)L.items[i]=it}else L.items.push(it);
+ save(LK,L);resetForm();render();
+});
+$('m-cancel').addEventListener('click',resetForm);
+$('m-items').addEventListener('click',e=>{
+ const ed=e.target.closest('[data-ed]'),del=e.target.closest('[data-del]');
+ if(del){const it=L.items.find(x=>x.id===del.dataset.del);if(it&&confirm('確定刪除「'+it.name+'」嗎？')){L.items=L.items.filter(x=>x.id!==it.id);save(LK,L);if(editing===it.id)resetForm();render()}}
+ if(ed){const it=L.items.find(x=>x.id===ed.dataset.ed);if(!it)return;editing=it.id;$('m-name').value=it.name;$('m-amt').value=it.amt;if(it.type!=='tr')$('m-cat').value=it.cat;Object.assign(sel,{date:it.date,pay:it.pay,who:it.who,type:it.type||'out'});paint();$('m-ftitle').textContent='修改這一筆';$('m-add').textContent='儲存修改';$('m-editbtns').style.display='flex';$('m-ftitle').scrollIntoView({block:'start'})}
+});
+[['m-start-me','startMe'],['m-start-mom','startMom']].forEach(([id,k])=>$(id).addEventListener('input',()=>{const v=parseFloat($(id).value);L[k]=v>=0?v:0;save(LK,L);const a=$('m-start-me').value,b=$('m-start-mom').value;render();$('m-start-me').value=a;$('m-start-mom').value=b}));
+$('m-copy').addEventListener('click',async()=>{
+ const {w}=wallets();
+ const lines=['香港記帳（起始現金：我 '+hk(L.startMe)+'、媽媽 '+hk(L.startMom)+'）'];
+ ['12/27','12/28','12/29'].forEach(d=>{const its=L.items.filter(i=>i.date===d);if(its.length){lines.push('',d==='12/27'?'出發前':d);its.forEach(i=>lines.push(i.type==='tr'?`${i.name}｜${hk(i.amt)}｜分錢 ${i.who}→${other(i.who)}`:`${i.name}｜${i.type==='in'?'+':''}${hk(i.amt)}｜${i.cat}｜${i.pay}｜${i.who}付${i.type==='in'?'｜退回':''}`))}});
+ lines.push('','現金剩餘：我 '+hk(w['我'])+'、媽媽 '+hk(w['媽媽'])+'、合計 '+hk(w['我']+w['媽媽']));
+ const txt=lines.join('\n');let ok=false;
+ try{await navigator.clipboard.writeText(txt);ok=true}catch(e){}
+ $('m-copied').style.display='block';
+ if(ok){$('m-copied').textContent='已複製，可以貼到 LINE 或備忘錄保存。';$('m-copybox').style.display='none'}
+ else{$('m-copied').textContent='這個瀏覽器不能自動複製，請長按下面的文字全選複製。';$('m-copybox').value=txt;$('m-copybox').style.display='block'}
+});
+$('m-clear').addEventListener('click',()=>{if(L.items.length&&confirm('確定清除全部記錄嗎？清除後無法復原，建議先按「複製全部記錄」備份。')){L.items=[];save(LK,L);resetForm();render()}});
+const showRate=()=>{$('m-rate').value=R.rate;$('m-rateinfo').innerHTML=`目前匯率：<b>1 港幣 ≈ ${R.rate} 新台幣</b>（${esc(R.src)}${R.time?'，'+esc(R.time):''}）`};
+let last='hkd';
+const conv=()=>{const r=R.rate;if(last==='hkd'){const v=parseFloat($('m-hkd').value);$('m-twd').value=v>=0?Math.round(v*r*100)/100:''}else{const v=parseFloat($('m-twd').value);$('m-hkd').value=v>=0?Math.round(v/r*100)/100:''}};
+$('m-hkd').addEventListener('input',()=>{last='hkd';conv()});
+$('m-twd').addEventListener('input',()=>{last='twd';conv()});
+$('m-rate').addEventListener('input',()=>{const v=parseFloat($('m-rate').value);if(v>0){R={rate:v,time:'',src:'手動輸入'};save(RK,R);$('m-rateinfo').innerHTML=`目前匯率：<b>1 港幣 ≈ ${v} 新台幣</b>（手動輸入）`;conv();render()}});
+const fetchRate=async manual=>{
+ if(manual)$('m-rateinfo').textContent='匯率讀取中…';
+ try{const c=new AbortController(),t=setTimeout(()=>c.abort(),8000);
+  const res=await fetch('https://open.er-api.com/v6/latest/HKD',{signal:c.signal});clearTimeout(t);
+  const j=await res.json();const v=j&&j.rates&&j.rates.TWD;
+  if(j.result!=='success'||!(v>0))throw 0;
+  const d=new Date(j.time_last_update_unix*1000);
+  R={rate:Math.round(v*10000)/10000,time:'更新於 '+(d.getMonth()+1)+'/'+d.getDate(),src:'網路最新匯率'};save(RK,R);showRate();conv();render();
+ }catch(e){showRate();$('m-rateinfo').innerHTML+='<br>沒辦法連網抓最新匯率，先用上面的匯率，也可以手動輸入。'}
+};
+$('m-refresh').addEventListener('click',()=>fetchRate(true));
+paint();render();showRate();
+if(!(R.src==='手動輸入'))fetchRate(false);
+}
+</script>
+
+<script>
+{
+const M=q=>'https://www.google.com/maps/search/?api=1&query='+encodeURIComponent(q);
+const L={ael:['機場快綫','#00888a'],tcl:['東涌綫','#f7943e'],tw:['荃灣綫','#e2231a'],isl:['港島綫','#0075c2'],tml:['屯馬綫','#9a3820']};
+const leg=(l,dir,from,to,n,via)=>({l,dir,from,to,n,via});
+const xf=t=>({x:t});
+const R={
+airIn:[leg('ael','往香港','機場','青衣',1),xf('在<b>青衣</b>下車並出閘（機場快線票會被收走）。用剛換開的零錢，在青衣站的<b>一般地鐵售票機</b>買兩張單程票到「<b>尖沙咀</b>」，再跟著「東涌綫」指示進站'),leg('tcl','往香港','青衣','荔景',1),xf('在<b>荔景</b>下車，換搭荃灣綫（通常就在對面月台）'),leg('tw','往中環','荔景','尖沙咀',9,'美孚、荔枝角、長沙灣、深水埗、太子、旺角、油麻地、佐敦'),xf('從 <b>B2 出口</b>出站，步行約 5 分鐘到飯店')],
+tstSw:[leg('tw','往中環','尖沙咀','金鐘',1),xf('在<b>金鐘</b>下車，跟著「港島綫 往堅尼地城」指示換車'),leg('isl','往堅尼地城','金鐘','上環',2,'中環'),xf('上環站出站後，打開下方地圖連結步行約 5 分鐘')],
+cenTst:[xf('從雅俗共想走約 5 分鐘到<b>中環站</b>（中環是荃灣綫終點站，任何一班車都可以搭）'),leg('tw','往荃灣','中環','尖沙咀',2,'金鐘'),xf('從 <b>B2 出口</b>出站，步行約 5 分鐘回飯店')],
+tsteHh:[xf('從飯店走到尖東站 <b>P3 出口</b>（約 5 分鐘）'),leg('tml','往烏溪沙','尖東','紅磡',1),xf('從紅磡站 <b>C3、D2、D3 或 D4 出口</b>出站，步行約 5 分鐘到紅館')],
+hhTste:[leg('tml','往屯門','紅磡','尖東',1),xf('從 <b>P3 出口</b>出站，步行約 5 分鐘回飯店')],
+tstJor:[xf('從飯店走到尖沙咀站 <b>B2 出口</b>（約 5 分鐘）'),leg('tw','往荃灣','尖沙咀','佐敦',1),xf('佐敦站出站後，打開下方地圖連結步行約 3–5 分鐘')],
+jorTst:[leg('tw','往中環','佐敦','尖沙咀',1),xf('從 <b>B2 出口</b>出站，步行約 5 分鐘回飯店')],
+airOut:[xf('從飯店走到尖沙咀站 <b>B2 出口</b>，在售票機買一般單程票到「<b>青衣</b>」'),leg('tw','往荃灣','尖沙咀','荔景',9,'佐敦、油麻地、旺角、太子、深水埗、長沙灣、荔枝角、美孚'),xf('在<b>荔景</b>下車，換搭東涌綫（通常就在對面月台）'),leg('tcl','往東涌','荔景','青衣',1),xf('在<b>青衣</b>下車並出閘，跟著「機場快綫」指示到機場快線<b>客務中心</b>（人工櫃台），買<b>兩人團體票到機場</b>，再進站'),leg('ael','往博覽館','青衣','機場',1),xf('到機場站後，跟著指示到<b>一號客運大樓</b>找長榮櫃台')]
+};
+const rt=r=>`<div class="rt">${r.map(s=>s.x?`<div class="xf">↳ ${s.x}</div>`:`<div class="leg"><div class="bar" style="background:${L[s.l][1]}"></div><div><span class="ln" style="background:${L[s.l][1]}">${L[s.l][0]}</span><b>${s.from} → ${s.to}</b>　坐 ${s.n} 站<small>搭「${s.dir}」方向${s.via?'｜經過 '+s.via:''}</small></div></div>`).join('')}</div>`;
+const AR=[
+{n:'1. 青衣轉車（最省錢，行程表用這條）',w:'機場快線最便宜，但要轉兩次車、坐比較多站。',t:'60–70 分鐘',c:'團體票 HK$100＋地鐵兩張',x:'2 次',
+tk:'機場：機場快線客務中心買兩人團體票到青衣（用 HK$500 付）。青衣：出閘後在一般地鐵售票機買兩張到尖沙咀。',
+i:[leg('ael','往香港','機場','青衣',1),xf('在<b>青衣</b>出閘，到一般地鐵售票機買票到「尖沙咀」'),leg('tcl','往香港','青衣','荔景',1),xf('在<b>荔景</b>換荃灣綫（通常在對面月台）'),leg('tw','往中環','荔景','尖沙咀',9,'美孚、荔枝角、長沙灣、深水埗、太子、旺角、油麻地、佐敦'),xf('<b>B2 出口</b>，步行約 5 分鐘到飯店')],
+o:[xf('尖沙咀站 <b>B2</b> 進站，售票機買票到「青衣」'),leg('tw','往荃灣','尖沙咀','荔景',9,'佐敦、油麻地、旺角、太子、深水埗、長沙灣、荔枝角、美孚'),xf('在<b>荔景</b>換東涌綫（通常在對面月台）'),leg('tcl','往東涌','荔景','青衣',1),xf('在<b>青衣</b>出閘，到機場快線客務中心買兩人團體票到機場'),leg('ael','往博覽館','青衣','機場',1)]},
+{n:'2. 九龍站轉柯士甸（最順，帶行李推薦）',w:'不用過海、地鐵只坐 1 站。拖行李不想走通道，也可以在九龍站直接坐計程車到飯店（約 10 分鐘，付現金）。',t:'45–55 分鐘',c:'團體票 HK$150＋地鐵兩張（或計程車）',x:'1 次',
+tk:'機場：機場快線客務中心買兩人團體票到九龍。柯士甸：在一般地鐵售票機買兩張到尖東。',
+i:[leg('ael','往香港','機場','九龍',2,'青衣'),xf('在<b>九龍</b>出閘，經香港西九龍站旁的通道走到<b>柯士甸站</b>（約 5–10 分鐘，地圖上的虛線），售票機買票到「尖東」'),leg('tml','往烏溪沙','柯士甸','尖東',1),xf('<b>P3 出口</b>，步行約 5 分鐘到飯店')],
+o:[xf('尖東站 <b>P3</b> 進站，售票機買票到「柯士甸」'),leg('tml','往屯門','尖東','柯士甸',1),xf('在<b>柯士甸</b>出閘，走通道到<b>九龍站</b>，在機場快線客務中心買兩人團體票到機場'),leg('ael','往博覽館','九龍','機場',2,'青衣')]},
+{n:'3. 香港站轉中環（朋友建議）',w:'紅線只坐 2 站，但最貴，香港站走到中環站的地下通道也比較長。',t:'50–60 分鐘',c:'團體票 HK$170＋地鐵兩張',x:'1 次',
+tk:'機場：機場快線客務中心買兩人團體票到香港。中環：在一般地鐵售票機買兩張到尖沙咀。',
+i:[leg('ael','往香港','機場','香港',3,'青衣、九龍'),xf('在<b>香港站</b>出閘，跟著指示走地下通道到<b>中環站</b>（約 5–10 分鐘），售票機買票到「尖沙咀」'),leg('tw','往荃灣','中環','尖沙咀',2,'金鐘'),xf('<b>B2 出口</b>，步行約 5 分鐘到飯店')],
+o:[xf('尖沙咀站 <b>B2</b> 進站，售票機買票到「中環」'),leg('tw','往中環','尖沙咀','中環',2,'金鐘'),xf('在<b>中環</b>出閘，走地下通道到<b>香港站</b>，在機場快線客務中心買兩人團體票到機場'),leg('ael','往博覽館','香港','機場',3,'九龍、青衣')]}
+];
+const KN=[
+['機場快線票只到指定站','機場快線的票只坐「機場 ↔ 青衣／九龍／香港」那一段。下車後要出閘，再另外買一般地鐵票。'],
+['地圖上的虛線','路線圖上兩個站之間的虛線，代表要先出閘、走路過去另一個站再進站，例如九龍站 ↔ 柯士甸站、尖沙咀站 ↔ 尖東站。'],
+['車票會被收走','單程票出站時閘口會收回。市區轉線不用出閘，同一張票坐到終點站，途中要收好。'],
+['售票機 vs 人工櫃台','一般地鐵在售票機投現金買，售票機通常不收 HK$500。人工櫃台（客務中心）可以換零錢、教你按售票機；機場快線團體票要在人工櫃台買。'],
+['一般地鐵沒有團體票','團體票只有機場快線有，市區地鐵一人買一張單程票。'],
+['八達通是什麼','香港的悠遊卡，刷卡進出站不用買票，車資也便宜一點。這趟只玩兩天，不辦也沒關係。'],
+['計程車可以付現金','路邊攔紅色計程車付現金，準備 HK$100 以下的小鈔，司機常找不開大鈔。給司機看中文地址、確認有跳錶、開 Google 地圖跟著看，下車拿收據。'],
+['Uber 付現只限 Uber Taxi','Uber 要選「Uber Taxi」並把付款方式設成「現金」才能付現；UberX 等一般車種不能付現。行程開始後不能改付款方式。']
+];
+const D1=[
+{id:'a1',t:'10:10',c:'rest',h:'抵達香港機場',p:['入境、領行李，大約 11:00 出來。到機場快線<b>客務中心</b>（人工櫃台）買<b>兩人團體票到青衣</b>，用 HK$500 付，順便換開零錢。'],tags:[]},
+{id:'a2',t:'11:00',h:'機場 → 尖沙咀（預留 70 分鐘）',p:['想走別條路線，看上方「機場路線」。'],r:R.airIn,tags:['轉車 2 次'],q:'Park Hotel Hong Kong'},
+{id:'a3',t:'12:10',h:'百樂酒店寄放行李、大廳等朋友',p:['飯店 14:00 起才能入住，先把行李寄放在櫃台。','媽媽的朋友約在飯店大廳會合，三個人一起去吃午餐。'],tags:[],q:'Park Hotel Hong Kong'},
+{id:'a4',t:'12:30',h:'三人午餐：榕哥陳皮燒鵝（媽媽請客）',p:['<span class="k">地址</span> 尖沙咀金馬倫道 48 號 The One 地下 B 舖（飯店走路約 3 分鐘）','<span class="k">營業</span> 每天 07:00–24:00','點招牌陳皮燒鵝，加一份叉燒。','<b>如果朋友想換店，附近也可以：</b>棋子燒鵝（加拿分道 40 號，10:00–22:00，也是燒鵝）；華星冰室（棉登徑 8 號，07:30–22:30，港式茶餐廳，坐得比較舒服）。都在飯店走路 5 分鐘內。'],tags:['步行 3 分鐘'],tagc:{'步行 3 分鐘':'easy'},q:"Yung's Tangerine Peel Roast Goose Cameron Road Tsim Sha Tsui"},
+{id:'a5',t:'13:50',h:'尖沙咀 → 上環（預留 40 分鐘）',p:[],r:R.tstSw,tags:['轉車 1 次']},
+{id:'a6',t:'14:30',h:'兆成行（香薰油）',p:['<span class="k">地址</span> 上環蘇杭街 130 號','<span class="k">營業</span> 週一至週六 09:30–17:30，週日公休','60 多年的香薰油老店，大家來買「半島酒店同款」香氛油。精油可以放很久，適合當伴手禮。','預留 1 小時排隊、試聞和挑選。價格以現場為準。','<b>拍照：</b>白底紅字的老招牌和一排排瓶罐很有年代感，用 CCD 拍剛好是復古色調。'],tags:['伴手禮'],tagc:{'伴手禮':'gift'},q:'Shiu Shing Hong 130 Jervois Street Sheung Wan'},
+{id:'a6b',t:'15:30',h:'檸檬王 Lemon King（蜜餞）',p:['<span class="k">地址</span> 上環永吉街 18 號地下（從兆成行走約 5 分鐘）','<span class="k">營業</span> 每天 10:00–18:30（聖誕前後時間可能調整）','老字號蜜餞涼果店，招牌是甘草檸檬，也有話梅、桃乾等。可以放很久，適合當伴手禮。買完往中環街市走約 5 分鐘。'],tags:['伴手禮'],tagc:{'伴手禮':'gift'},q:'Lemon King 18 Wing Kut Street Sheung Wan'},
+{id:'a7',t:'15:55',h:'雅俗共想（媽媽累了就跳過）',p:['<span class="k">地址</span> 中環皇后大道中 93 號（從檸檬王走約 5 分鐘，路很平）','<span class="k">營業</span> 每天 13:00–19:00','小小一間復古雜貨店，賣老海報、90 年代港星卡片，可以陪媽媽找找劉德華的老物件。價格偏高，先逛再決定。','<b>順便找香港街景小幻燈片：</b>雅俗共想就在中環街市裡（皇后大道中 93 號），可以順便逛一圈找朋友買過的那種小幻燈片。不確定是哪家店，下面幾處可能有，拿朋友那個的照片問店員最快：','・雅俗共想（就是這家）　・<a href="https://www.google.com/maps/search/?api=1&query=%E5%8F%AE%E5%8F%AE%E8%80%81%E9%A6%99%E6%B8%AF%E8%BE%A6%E9%A4%A8%20%E4%B8%AD%E7%92%B0%E8%A1%97%E5%B8%82" target="_blank" rel="noopener" style="color:var(--red);font-weight:700">叮叮老香港辦館（賣懷舊玩意）›</a>　・<a href="https://www.google.com/maps/search/?api=1&query=%E4%B8%AD%E7%92%B0%E8%A1%97%E5%B8%82%20Central%20Market%20Hong%20Kong" target="_blank" rel="noopener" style="color:var(--red);font-weight:700">中環街市地面至二樓的文青小店 ›</a>','<b>中環街市拍照：</b>對稱的舊樓梯、室外庭院、復古紅燈和牆上的舊標語都很適合拍。','<b>拍照：</b>店內拍照先問老闆。從兆成行走過來時，可以繞到旁邊一條街的德輔道中，拍雙層叮叮電車經過，只多走一兩分鐘。'],tags:['懷舊'],q:'雅俗共想 93 Queen\'s Road Central'},
+{id:'a8',t:'16:30',h:'中環 → 尖沙咀（預留 30 分鐘）',p:[],r:R.cenTst,tags:['不用轉車'],tagc:{'不用轉車':'easy'}},
+{id:'a9',t:'17:00',h:'霸王茶姬（美麗華廣場，看時間決定）',p:['<b>時間夠就順路買：</b>就在尖沙咀站回飯店的路上。如果媽媽很累、想快點回飯店休息，就先跳過，晚上你一個人散步時再買（美麗華廣場和 K11 分店都開到 22:00）。','<span class="k">地址</span> 尖沙咀彌敦道 132 號美麗華廣場一期地下（尖沙咀站旁）','<span class="k">營業</span> 每天 10:00–22:00','招牌是伯牙絕弦（茉莉綠茶拿鐵）。買了帶回飯店喝。'],tags:['手搖飲'],q:'CHAGEE Mira Place 132 Nathan Road'},
+{id:'a10',t:'17:15',c:'rest',h:'飯店入住、休息到 17:45',p:['14:00 後就能入住。讓媽媽躺一下、手機充飽電，晚上才有體力。'],tags:[]},
+{id:'a11',t:'18:00',h:'晚餐：蓮香樓（尖沙咀）',p:['<span class="k">地址</span> 尖沙咀金巴利道 25 號 1–2 樓（飯店走路約 8 分鐘）','<span class="k">營業</span> 24 小時','老式茶樓，拿點心卡自己到點心檯點，推車經過也可以直接拿。','<b>拍照：</b>點心推車、蒸籠和茶壺很有香港味。'],tags:['步行 8 分鐘'],q:'Lin Heung Lau Kimberley Road Tsim Sha Tsui'},
+{id:'a12',t:'19:20',h:'送媽媽到紅館（建議坐計程車）',p:['<b>計程車（推薦）：</b>在蓮香樓樓下金巴利道攔紅色的士，跟司機說「紅館」，約 10 分鐘，付現金。','<b>地鐵：</b>走回飯店再去尖東站，路線如下。','<b>分開前先講好：散場後在哪裡集合</b>（例如媽媽入場的那個顏色閘口外面）。','<b>拍照：</b>進場前幫媽媽在紅館外的演唱會看板前拍一張。'],r:R.tsteHh,tags:['計程車或地鐵 1 站'],q:'Hong Kong Coliseum'}
+];
+const SOLO=[
+{id:'b1',t:'19:40',c:'solo',h:'尖東海濱 → 星光大道散步',p:['從紅館沿著海邊走回尖沙咀，約 25 分鐘，可以看對岸香港島的夜景。（「幻彩詠香江」燈光秀已在 2026 年 11 月停演。）','<b>拍照：</b>CCD 拍夜景容易糊，把相機靠在欄杆上穩住；拍人物加夜景就開閃光燈。'],tags:['步行'],q:'Avenue of Stars Hong Kong'},
+{id:'b2',t:'20:15',c:'solo',h:'祥興記上海生煎包',p:['<span class="k">地址</span> 尖沙咀樂道 48 號','<span class="k">營業</span> 09:00–21:00（21:00 關門，所以先去）','現點現煎，站著吃，咬下去小心燙。'],tags:['小吃'],q:'Cheung Hing Kee Shanghai Pan Fried Buns 48 Lock Road'},
+{id:'b3',t:'20:35',c:'solo',h:'Bakehouse',p:['<span class="k">地址</span> 尖沙咀漢口道 44 號（祥興記走 2 分鐘）','<span class="k">營業</span> 08:00–21:00','招牌酸種蛋撻，多買一個給媽媽當宵夜。只能外帶。'],tags:['蛋撻'],q:'Bakehouse 44 Hankow Road'},
+{id:'b4',t:'20:50',c:'solo',h:'滿記甜品：楊枝甘露',p:['<span class="k">地址</span> 尖沙咀麼地道 16 號地下 8 號舖（Bakehouse 走約 5 分鐘）','<span class="k">營業</span> 13:00–23:00','老牌港式甜品店，楊枝甘露是招牌。可以坐下來休息一下。'],tags:['甜品'],q:'Honeymoon Dessert 16 Mody Road Tsim Sha Tsui'},
+{id:'b5',t:'21:30',c:'solo',h:'回飯店休息',p:['路上想喝飲料的話，飯店旁的尖東也有一家蜜雪冰城（見「甜品飲料」）。'],tags:[]},
+{id:'b6',t:'22:15',c:'solo',h:'出發去紅館接媽媽',p:['搭地鐵一站，或走路約 12 分鐘到紅磡站。','<b>22:40 前</b>到約好的集合點。'],r:R.tsteHh,tags:['地鐵 1 站'],q:'Hong Kong Coliseum'},
+{id:'b7',t:'23:00',h:'散場，一起回飯店',p:['剛散場時紅磡站和計程車排班處都非常擠。<b>先在集合點旁等 15–20 分鐘</b>，人潮散一點再搭地鐵，媽媽也不用一直站著擠。'],r:R.hhTste,tags:['地鐵 1 站']}
+];
+const D2=[
+{id:'c0',t:'08:00',h:'飯店早餐',p:['在百樂酒店吃早餐，慢慢吃不用趕（供餐時間以飯店公告為準）。'],tags:[]},
+{id:'c1',t:'09:00',c:'rest',h:'回房間休息',p:['先不退房（退房時間是 12:00）。行李留在房間，只帶隨身包出門。'],tags:[]},
+{id:'c2',t:'09:40',h:'尖沙咀 → 佐敦（預留 20 分鐘）',p:[],r:R.tstJor,tags:['不用轉車'],tagc:{'不用轉車':'easy'}},
+{id:'c3',t:'10:00',h:'澳洲牛奶公司：坐下來吃燉奶',p:['<span class="k">地址</span> 佐敦白加士街 47 號（佐敦站出來步行約 3–5 分鐘）','<span class="k">營業</span> 07:30–22:00（週四公休，週二有開）','早餐已經吃過，這裡就點招牌燉奶和港式奶茶，坐著讓媽媽休息。要併桌、上菜很快。如果要等超過 15 分鐘就跳過。','<b>拍照：</b>店裡很忙，拍桌上的餐點就好，不太適合拍人。'],tags:['甜品'],q:'Australia Dairy Company 47 Parkes Street Jordan'},
+{id:'c4',t:'10:40',h:'巧佳小巴用品（小巴博物館）',p:['<span class="k">地址</span> 佐敦炮台街 39 號（從澳洲牛奶公司慢慢走約 8–10 分鐘）','<span class="k">營業</span> 每天 10:30–18:00','香港小巴招牌造型的鑰匙圈約 HK$35、大招牌約 HK$100，可以挑寫地名或港式俚語的款式，很有紀念價值。','<b>拍照：</b>店裡有一區可以跟小巴模型合照，旁邊整面都是小巴招牌，很適合幫媽媽拍。'],tags:['伴手禮'],tagc:{'伴手禮':'gift'},q:'Public Minibus Museum 39 Battery Street Jordan'},
+{id:'c5',t:'11:10',h:'蜜雪冰城（佐敦）',p:['<span class="k">地址</span> 佐敦彌敦道 240–252 號地下 4–5 號舖（就在佐敦站附近）','<span class="k">營業</span> 09:00–23:30','冰淇淋和珍珠奶茶都很便宜，可以調甜度和冰量。'],tags:['手搖飲'],q:'Mixue Jordan 240 Nathan Road'},
+{id:'c6',t:'11:20',h:'佐敦 → 尖沙咀（預留 20 分鐘）',p:[],r:R.jorTst,tags:['不用轉車'],tagc:{'不用轉車':'easy'}},
+{id:'c7',t:'11:40',c:'rest',h:'回房間收行李，12:00 前退房',p:['上個洗手間、整理伴手禮，再到櫃台退房。'],tags:[]},
+{id:'c8',t:'12:10',h:'尖沙咀 → 機場（預留 75 分鐘）',p:['想走別條路線，看上方「機場路線」。'],r:R.airOut,tags:['轉車 2 次']},
+{id:'c9',t:'13:25',h:'機場報到、午餐',p:['在一號客運大樓找長榮櫃台報到。午餐在機場隨意吃；如果還想吃點心，你清單裡的蓮香樓機場店也在一號客運大樓，24 小時營業。'],tags:[],q:'Lin Heung Lau HKIA Terminal 1'},
+{id:'c10',t:'15:30',c:'rest',h:'起飛回台灣',p:['17:10 抵達桃園。'],tags:[]}
+];
+const SW=[
+['滿記甜品（楊枝甘露）','麼地道 16 號，13:00–23:00。已排在 12/28 晚上。','Honeymoon Dessert 16 Mody Road Tsim Sha Tsui'],
+['龍糖坊（楊枝甘露）','亞士厘道 22 號，11:30–23:30。有楊枝甘露刨冰，滿記客滿時換這家。','龍糖坊 尖沙咀 亞士厘道22號'],
+['霸王茶姬（美麗華廣場）','彌敦道 132 號，10:00–22:00。已排在 12/28 下午回尖沙咀時。','CHAGEE Mira Place 132 Nathan Road'],
+['霸王茶姬（K11 Art Mall）','河內道 18 號地下，10:00–22:00。另一家分店，晚上散步時也可以買。','CHAGEE K11 Art Mall'],
+['蜜雪冰城（佐敦）','彌敦道 240–252 號，09:00–23:30。已排在 12/29 早上。','Mixue Jordan 240 Nathan Road'],
+['蜜雪冰城（尖東）','科學館道 14 號新文華中心，09:30–22:30。就在飯店附近，12/28 晚上可以順路買。','Mixue Tsim Sha Tsui Science Museum Road']
+];
+const BK=[
+['華星冰室（尖沙咀）','棉登徑 8 號，07:30–22:30。想吃港式茶餐廳又不想排隊時用，離飯店近。','Chrisly Cafe 8 Minden Avenue Tsim Sha Tsui'],
+['盛意小館點心粥麵','漆咸道南，就在飯店旁邊，07:30–18:00。想就近吃點心時用。','盛意小館點心粥麵 Chatham Road South'],
+['Milkfill','加拿分道 20 號，11:00–22:00。拿破崙酥皮泡芙，晚上想多吃一家甜點時用。','Milkfill 20 Carnarvon Road'],
+['啊一檸檬茶','加拿分道地下 A3 號，11:00–23:30。手打檸檬茶，推薦鳳凰單叢檸檬茶。','The One Lemon Tea Carnarvon Road'],
+['Hashtag B（尖沙咀）','加拿分道 49C 號，08:00–22:00。拿破崙蛋撻。','Hashtag B Tsim Sha Tsui'],
+['棋子燒鵝（尖沙咀）','加拿分道 40 號，10:00–22:00。榕哥客滿時的燒鵝替代。','棋子燒鵝 尖沙咀 加拿分道']
+];
+const SK=[
+['九龍寨城公園','12/29 改成 09:00 出門後只剩約 3 小時。從宋皇臺站出來要走約 10 分鐘，園區裡也要走不少路，電影場景展還要領票排時段，對媽媽的腳負擔太大。'],
+["Owl's Choux","最近的評論多半說要排 30–40 分鐘，超過 15 分鐘上限。"],
+['竺扶大班燒味（灣仔）','尖峰時段要排 20–30 分鐘，而且已經排了陳皮燒鵝。'],
+['跑馬地馬場、MB3 Members Box','夜賽通常在週三，12/28、12/29 是週一和週二，應該沒有賽事。'],
+['翠華餐廳、譚仔三哥','台灣都有分店。'],
+['文記車仔麵、通達食店、元朗冰室','Google 評分偏低（3.2–3.6）。'],
+['糖水佬（深水埗）、地茂館（九龍城）','楊枝甘露在尖沙咀就吃得到，不必另外繞路。'],
+['倫敦大酒樓（旺角）','點心已經排了蓮香樓。'],
+['義順牛奶公司','燉奶在澳洲牛奶公司就吃得到；查到的是銅鑼灣分店，要過海。'],
+['正宗長洲糯米糍（旺角）','評論說品質不太穩定，還要繞去旺角。'],
+['華嫂冰室、Soft Thunder','同類型已經排了；Soft Thunder 在灣仔。']
+];
+const TP=[
+['零錢準備','地鐵單程票和計程車都用現金，每天出門前在錢包放一些港幣零錢和小鈔，買票比較快。'],
+['散場集合','紅館散場時一次湧出好幾千人。先約好集合點、手機充飽電，萬一走散就約在紅磡站 C3 出口。'],
+['伴手禮預算','新台幣 300–500 元大約等於 HK$75–125。小巴鑰匙圈 HK$35 一個，香薰油選小瓶就在預算內。'],
+['媽媽的腳','在地鐵站裡可以跟著輪椅標誌找升降機，少爬樓梯。累了就改坐計程車。'],
+['相機和電池','相機電池放隨身行李，不要託運。香港插座是英式三孔，記得帶轉接頭，晚上在飯店把相機電池充飽。'],
+['兆成行要早點到','聽說傍晚以後不太方便試聞，所以排在下午一點多，第一個去。']
+];
+const CASH={
+a1:['兩人團體票到青衣約 HK$100（以櫃台為準）','在機場快線客務中心（人工櫃台）用 1 張 HK$500 付，順便換開大鈔'],
+a2:['青衣到尖沙咀的一般地鐵票兩張，金額看售票機','用剛換開的零錢，在青衣站一般地鐵售票機買'],
+a3:['演唱會門票費 HK$1,100（媽媽交給朋友）','用 2 張 HK$500＋1 張 HK$100 剛好付清'],
+a10:['入住押金約 HK$500（退房時退還）','能刷信用卡就刷卡；要付現金的話，用 1 張 HK$500 整張付，零錢留著後面用'],
+c7:['退房時退回押金 +HK$500','退房時記得跟櫃台拿回押金'],
+a4:['三人約 HK$350–450（媽媽請客）','可以用 HK$500 結帳，找回的小鈔留著下午用'],
+a5:['兩人約 HK$30','用早上找開的小鈔在售票機買'],
+a6:['伴手禮建議預留 HK$200–300','老店小舖，用 HK$100 或小鈔付；要用 HK$500 先問店家能不能找'],
+a7:['先看價再決定，預留 HK$100–200','小店，用小鈔付'],
+a8:['兩人約 HK$25','售票機用小鈔或零錢買'],
+a9:['兩杯約 HK$70','用小鈔或 HK$100 付'],
+a6b:['預留約 HK$100–200','小店，用小鈔付'],
+a11:['兩人約 HK$250–350','可以用 HK$500 結帳，晚上搭計程車和買宵夜就有小鈔'],
+a12:['計程車約 HK$60；地鐵兩人約 HK$15','計程車不要用 HK$500，司機常找不開，用 HK$20、HK$50 付'],
+b2:['一人約 HK$40','小店，用小鈔付'],
+b3:['約 HK$40–60','用小鈔付'],
+b4:['一人約 HK$50–70','用小鈔或 HK$100 付'],
+b6:['一人約 HK$5–10','售票機用零錢買'],
+b7:['兩人約 HK$15','售票機用零錢買'],
+c2:['兩人約 HK$15','售票機用小鈔或零錢買'],
+c4:['鑰匙圈一個 HK$35，預留 HK$100–200','小店，用小鈔付'],
+c3:['兩人約 HK$100','可以用 HK$100 付'],
+c5:['兩杯約 HK$40','用小鈔付'],
+c6:['兩人約 HK$15','售票機用小鈔或零錢買'],
+c8:['一般地鐵到青衣兩張（金額看售票機）＋機場快線兩人團體票約 HK$100','地鐵票在尖沙咀站售票機用零錢買；機場快線團體票在青衣站的機場快線客務中心（人工櫃台）用 1 張 HK$500 付'],
+c9:['兩人約 HK$250–300','機場餐廳可以用 HK$500 結帳']
+};
+const arc=a=>`<div class="rc"><h3>${a.n}</h3><p class="why2">${a.w}</p><div class="kv"><div>預計時間<b>${a.t}</b></div><div>兩人預算<b>${a.c}</b></div><div>轉車<b>${a.x}</b></div></div><p class="tkt"><b>怎麼買票：</b>${a.tk}</p><h4>去程：機場 → 飯店</h4>${rt(a.i)}<h4>回程：飯店 → 機場</h4>${rt(a.o)}</div>`;
+const tag=(s,c)=>`<span class="tg ${(c&&c[s])||''}">${s}</span>`;
+const card=s=>`<li class="st ${s.c||''}" data-id="${s.id}"><div class="tm">${s.t}</div><div class="cd"><div class="hd"><h3>${s.h}</h3><label class="ck" aria-label="完成 ${s.h}"><input type="checkbox" id="ck-${s.id}"></label></div>${s.tags.length?`<div class="tags">${s.tags.map(x=>tag(x,s.tagc)).join('')}</div>`:''}${s.p.map(x=>`<p>${x}</p>`).join('')}${s.r?rt(s.r):''}${CASH[s.id]?`<p class="cash"><b>預算</b> ${CASH[s.id][0]}<br><b>付款</b> ${CASH[s.id][1]}</p>`:''}${s.q?`<a class="map" href="${M(s.q)}" target="_blank" rel="noopener">在 Google 地圖打開 ›</a>`:''}</div></li>`;
+const boxes=a=>a.map(b=>`<div class="box"><b>${b[0]}</b><p>${b[1]}</p><a href="${M(b[2])}" target="_blank" rel="noopener">地圖 ›</a></div>`).join('');
+const ov=document.getElementById('ov');document.getElementById('mpb').addEventListener('click',()=>ov.classList.add('on'));document.getElementById('ovc').addEventListener('click',()=>ov.classList.remove('on'));addEventListener('keydown',e=>{if(e.key==='Escape')ov.classList.remove('on')});
+document.getElementById('ar').innerHTML=AR.map(arc).join('');
+document.getElementById('kn').innerHTML=KN.map(s=>`<div><b>${s[0]}</b><p>${s[1]}</p></div>`).join('');
+document.getElementById('d1').innerHTML=D1.map(card).join('')+`<li class="split">19:40 之後分頭行動：媽媽看演唱會，我在尖沙咀吃一輪（黃框）</li>`+SOLO.map(card).join('');
+document.getElementById('d2').innerHTML=D2.map(card).join('');
+document.getElementById('sw').innerHTML=boxes(SW);
+document.getElementById('bk').innerHTML=boxes(BK);
+document.getElementById('sk').innerHTML=SK.map(s=>`<div class="why"><b>${s[0]}</b><span>${s[1]}</span></div>`).join('');
+document.getElementById('tp').innerHTML=TP.map(s=>`<div class="box"><b>${s[0]}</b><p>${s[1]}</p></div>`).join('');
+const KEY='hk-trip-done';
+let done={};try{done=JSON.parse(localStorage.getItem(KEY))||{}}catch(e){}
+const prog=()=>{[['d1','p1'],['d2','p2']].forEach(([l,p])=>{const all=document.querySelectorAll('#'+l+' .st'),n=[...all].filter(x=>x.classList.contains('done')).length;document.getElementById(p).style.width=(all.length?n/all.length*100:0)+'%'})};
+document.querySelectorAll('.st').forEach(li=>{const id=li.dataset.id,cb=li.querySelector('input');if(done[id]){cb.checked=true;li.classList.add('done')}cb.addEventListener('change',()=>{li.classList.toggle('done',cb.checked);if(cb.checked)done[id]=1;else delete done[id];try{localStorage.setItem(KEY,JSON.stringify(done))}catch(e){}prog()})});
+prog();
+}
+</script>
+</body>
+</html>
